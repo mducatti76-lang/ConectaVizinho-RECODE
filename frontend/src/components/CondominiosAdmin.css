@@ -1,0 +1,197 @@
+.condominio-entrada {
+  margin-top: 16px;
+  width: 100%;
+}
+
+.condominios-admin {
+  display: grid;
+  gap: 16px;
+  margin-top: 24px;
+}
+
+.condominios-admin > .app-diagnostic {
+  justify-self: start;
+}
+
+.account-content .condominios-admin > .app-diagnostic {
+  color: #173246;
+  font-weight: 750;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 4px;
+}
+
+.account-content .condominios-admin > .app-diagnostic:hover:not(:disabled) {
+  color: #0d2536;
+  text-decoration-thickness: 2px;
+}
+
+.account-content .condominios-admin > .app-diagnostic:focus-visible {
+  outline-color: #173246;
+}
+
+.condominio-cabecalho,
+.condominio-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.condominio-cabecalho h2 {
+  margin: 0;
+}
+
+.condominio-acoes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.condominio-lista {
+  display: grid;
+  gap: 12px;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.condominio-item,
+.condominio-detalhes,
+.condominio-vazio,
+.condominio-confirmacao {
+  padding: clamp(14px, 3vw, 22px);
+  border: 1px solid var(--app-line);
+  border-radius: 13px;
+  background: var(--app-background);
+  overflow-wrap: anywhere;
+}
+
+.account-content .condominios-admin { margin-top: 28px; }
+.account-content .condominio-item,
+.account-content .condominio-detalhes,
+.account-content .condominio-vazio,
+.account-content .condominio-confirmacao { border-color: #ded9ce; border-radius: 8px; background: #fff; }
+.account-content .condominio-cabecalho h2 { color: #132a3a; font-size: 25px; }
+.account-content .condominio-lista { gap: 10px; }
+.account-content .condominio-item { padding: 18px 20px; }
+.account-content .condominio-detalhes dt { color: #132a3a; }
+.account-content .usuario-form select { border-color: #cfc9be; border-radius: 7px; background: #fff; }
+
+.condominio-item h3 {
+  font-size: 18px;
+  color: var(--app-heading);
+  margin: 0 0 4px;
+}
+
+.condominio-item p,
+.condominio-feedback {
+  font-size: 15px;
+}
+
+.condominios-admin .auth-alert {
+  margin-top: 0;
+}
+
+.condominio-sucesso {
+  padding: 10px 13px;
+  color: var(--success-text);
+  background: var(--success-bg);
+  border-radius: 9px;
+}
+
+.condominio-excluir {
+  color: var(--error-text);
+  border-color: #f2cfca;
+  background: var(--error-bg);
+}
+
+.condominio-excluir:hover:not(:disabled) {
+  background: #fce0dc;
+}
+
+.condominio-perigo {
+  background: var(--error);
+}
+
+.condominio-perigo:hover:not(:disabled) {
+  background: var(--error-text);
+}
+
+.condominio-detalhes,
+.condominio-campos {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px 20px;
+  margin: 0;
+}
+
+.condominio-detalhes dt {
+  font-weight: 650;
+  color: var(--app-heading);
+}
+
+.condominio-detalhes dd {
+  margin: 0;
+}
+
+.condominio-form {
+  display: grid;
+  gap: 20px;
+  max-width: 720px;
+}
+
+.condominio-campo--nome {
+  grid-column: 1 / -1;
+}
+
+.condominio-campo-erro,
+.condominio-campo-dica {
+  font-size: 14px;
+}
+
+.condominio-campo-erro {
+  color: var(--error-text);
+}
+
+.usuario-form select {
+  width: 100%;
+  min-height: 49px;
+  box-sizing: border-box;
+  padding: 10px 14px;
+  border: 1px solid #c7bdd2;
+  border-radius: 10px;
+  background: #fcfbff;
+  color: var(--app-heading);
+  font: inherit;
+  font-size: 16px;
+}
+
+.usuario-form select[aria-invalid='true'] {
+  border-color: var(--error);
+}
+
+.usuario-form select:focus-visible {
+  outline: 3px solid var(--app-action);
+  outline-offset: 3px;
+}
+
+.condominio-confirmacao .condominio-acoes {
+  margin-top: 16px;
+}
+
+@media (max-width: 620px) {
+  .condominio-detalhes,
+  .condominio-campos {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .condominio-acoes {
+    width: 100%;
+  }
+
+  .condominio-acoes button {
+    flex: 1 1 auto;
+  }
+}

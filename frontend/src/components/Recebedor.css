@@ -1,0 +1,93 @@
+.account-panel--recebedor .sidebar-nav button {
+  min-height: 44px;
+  overflow-wrap: anywhere;
+}
+
+.account-panel--recebedor .account-role { color: #76581f; }
+.account-panel--recebedor .account-header > div > p:last-child { color: #59656d; }
+.account-panel--recebedor .condominios-admin { gap: 20px; }
+.account-panel--recebedor .condominios-admin:has(h1) { margin-top: 0; }
+.account-panel--recebedor .condominio-cabecalho h1 { margin: 0; font-size: clamp(27px, 4vw, 40px); }
+.account-panel--recebedor .condominio-cabecalho h1:focus { outline: none; }
+.account-panel--recebedor .auth-primary:hover:not(:disabled) { background: #bc8629; }
+.account-panel--recebedor .solicitacao-lista-cabecalho { margin: 0; }
+.account-panel--recebedor .solicitacao-lista-cabecalho label { color: #4f5c65; font-size: 13px; }
+.account-panel--recebedor .solicitacao-lista-cabecalho select { min-height: 44px; }
+
+.recebedor-grade {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr));
+  gap: 16px;
+}
+
+.recebedor-card {
+  box-sizing: border-box;
+  min-width: 0;
+  padding: clamp(16px, 2vw, 26px);
+  border: 1px solid #ded9ce;
+  border-radius: 12px;
+  background: #fff;
+  color: #4f5c65;
+  overflow-wrap: anywhere;
+}
+
+.recebedor-card h3 { margin: 0 0 8px; color: #132a3a; font-size: 18px; line-height: 1.3; }
+.recebedor-card p, .recebedor-descricao-secao { font-size: 15px; }
+.recebedor-descricao-secao { color: #4f5c65; }
+.recebedor-disponibilidade, .recebedor-orientacao { border-left: 4px solid #c9922f; }
+.recebedor-disponibilidade strong { color: #173246; }
+.recebedor-disponibilidade p + p { margin-top: 6px; }
+.recebedor-atalhos .condominio-acoes { margin-top: 14px; }
+
+.recebedor-indicadores {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  margin: 0;
+}
+
+.recebedor-indicadores .recebedor-card { padding: clamp(12px, 1.75vw, 22px); }
+.recebedor-indicadores dt { font-size: 14px; font-weight: 650; line-height: 1.35; }
+.recebedor-indicadores dd { margin: 6px 0 0; color: #132a3a; font-size: 28px; font-weight: 750; line-height: 1.1; }
+
+.recebedor-previa { display: flex; flex-direction: column; align-items: start; gap: 12px; }
+.recebedor-previa ul { align-self: stretch; }
+.recebedor-previa > button { margin-top: auto; }
+.account-panel--recebedor .recebedor-previa .solicitacao-item { padding: 12px; background: #faf8f3; }
+.account-panel--recebedor .solicitacao-item:has(.status-pendente) { border-left: 4px solid #c9922f; }
+.recebedor-previa h4 { margin: 0 0 4px; color: #132a3a; font-size: 16px; line-height: 1.3; }
+
+.account-panel--recebedor :is(.solicitacao-progresso, .condominio-detalhes) { border-radius: 12px; }
+.account-panel--recebedor .solicitacao-progresso li { color: #59656d; font-size: 13px; }
+.account-panel--recebedor .solicitacao-progresso li span { color: #59656d; }
+.account-panel--recebedor .solicitacao-progresso li.is-complete { color: #173246; }
+.account-panel--recebedor .solicitacao-progresso li[aria-current='step'] span { outline: 2px solid #76581f; outline-offset: 2px; }
+.account-panel--recebedor .progresso-cabecalho > span { color: #76581f; }
+
+@media (max-width: 680px) {
+  .account-panel--recebedor .sidebar-nav { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (max-width: 560px) {
+  .account-panel--recebedor .solicitacao-lista-cabecalho select { min-width: 0; }
+  .account-panel--recebedor .solicitacao-progresso ol { min-width: 0; grid-template-columns: 1fr; gap: 10px; }
+  .account-panel--recebedor .solicitacao-progresso li {
+    grid-template-columns: 27px minmax(0, 1fr);
+    justify-items: start;
+    align-items: center;
+    text-align: left;
+  }
+  .account-panel--recebedor .solicitacao-progresso li::before {
+    top: -10px;
+    right: auto;
+    left: 12px;
+    width: 2px;
+    height: 22px;
+  }
+}
+
+@media (max-width: 370px) {
+  .recebedor-indicadores { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .recebedor-indicadores .recebedor-card:last-child { grid-column: 1 / -1; }
+}
+.account-panel--recebedor { overflow: visible; }

@@ -1,0 +1,48 @@
+# React e Vite
+node_modules/
+dist/
+dist-ssr/
+.vite/
+coverage/
+*.local
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Java, Spring Boot e Maven
+target/
+*.class
+*.log
+.m2/
+**/.mvn/settings.xml
+
+# VS Code e arquivos temporários
+.vscode/
+*.code-workspace
+*.tmp
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Variáveis de ambiente, configurações locais e credenciais
+.env
+.env.*
+*.env
+*.env.*
+!.env.example
+application-local.*
+application-secrets.*
+credentials.json
+secrets.json
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+
+# Backups privados do MySQL
+/Backup_conectavizinho/

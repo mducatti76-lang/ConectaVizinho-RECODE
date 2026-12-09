@@ -1,0 +1,2 @@
+CREATE USER 'conectavizinho_app'@'127.0.0.1'
+IDENTIFIED BY RANDOM PASSWORD;
